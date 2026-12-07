@@ -1,0 +1,92 @@
+{
+ "research": {
+  "w": 4742.0,
+  "h": 2795.5,
+  "levels": {
+   "l1": {
+    "scale": 1,
+    "tile": 1024,
+    "cols": 5,
+    "rows": 3
+   },
+   "l2": {
+    "scale": 2,
+    "tile": 1024,
+    "cols": 10,
+    "rows": 6
+   }
+  }
+ },
+ "user-flows": {
+  "w": 4766.0,
+  "h": 4277.5,
+  "levels": {
+   "l1": {
+    "scale": 1,
+    "tile": 1024,
+    "cols": 5,
+    "rows": 5
+   },
+   "l2": {
+    "scale": 2,
+    "tile": 1024,
+    "cols": 10,
+    "rows": 9
+   }
+  }
+ },
+ "ux-process": {
+  "w": 4742.0,
+  "h": 6599.5,
+  "levels": {
+   "l1": {
+    "scale": 1,
+    "tile": 1024,
+    "cols": 5,
+    "rows": 7
+   },
+   "l2": {
+    "scale": 2,
+    "tile": 1024,
+    "cols": 10,
+    "rows": 13
+   }
+  }
+ },
+ "design-system": {
+  "w": 4742.0,
+  "h": 3943.0,
+  "levels": {
+   "l1": {
+    "scale": 1,
+    "tile": 1024,
+    "cols": 5,
+    "rows": 4
+   },
+   "l2": {
+    "scale": 2,
+    "tile": 1024,
+    "cols": 10,
+    "rows": 8
+   }
+  }
+ },
+ "technical": {
+  "w": 4742.0,
+  "h": 4353.5,
+  "levels": {
+   "l1": {
+    "scale": 1,
+    "tile": 1024,
+    "cols": 5,
+    "rows": 5
+   },
+   "l2": {
+    "scale": 2,
+    "tile": 1024,
+    "cols": 10,
+    "rows": 9
+   }
+  }
+ }
+}

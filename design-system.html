@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design system · Kai</title>
+<meta name="description" content="Kai's design system: type, colour, shape, components and the rules behind them.">
+<meta name="theme-color" content="#E4E9EE">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="canvas-page">
+<header class="top">
+    <a class="key home-key" href="index.html" aria-label="Kai, home">Kai</a>
+    <nav class="pages panel" aria-label="Pages">
+      <div class="pages__scroll">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="process.html">UX process</a>
+        <a href="design-system.html" aria-current="page">Design system</a>
+        <a href="screens.html">Screens</a>
+        <a href="technical.html">Technical</a>
+        <a href="thesis.html">Thesis</a>
+      </div>
+    </nav>
+</header>
+<div class="viewport" data-boards='[{"name": "design-system", "label": "Design system", "x": 0, "y": 0}]' aria-label="Design system: scroll to zoom, drag to move">
+    <div class="world"></div>
+    <div class="hud hud--left">Scroll to zoom, drag to move</div>
+    <div class="hud hud--right">
+        <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+        <output aria-live="polite">100%</output>
+        <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+        <button type="button" data-zoom="fit">Fit</button>
+    </div>
+</div>
+<script src="assets/canvas.js" defer></script>
+<script src="assets/pages.js" defer></script>
+</body>
+</html>
